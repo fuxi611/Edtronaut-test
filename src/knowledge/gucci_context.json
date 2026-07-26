@@ -1,0 +1,10 @@
+{
+    "company_name": "Gucci Group",
+    "mission": "Defend the Group DNA while promoting brand autonomy.",
+    "brands": ["Gucci", "Saint Laurent", "Bottega Veneta", "Balenciaga", "Alexander McQueen", "Brioni", "Boucheron", "Pomellato", "DoDo"],
+    "hr_mandate": {
+        "primary": "Identify and develop talent, increase inter-brand mobility",
+        "constraint": "Supporting, not imposing on, brand DNA"
+    },
+    "simulation_goal": "Design a group-wide leadership system (define DNA, build 360°+coaching, rollout) without diluting brands."
+}

@@ -1,0 +1,29 @@
+\babel@toc {vietnamese}{}\relax 
+\contentsline {section}{\numberline {1}Executive Summary}{3}{section.1}%
+\contentsline {section}{\numberline {2}Persona \& Interaction Design}{4}{section.2}%
+\contentsline {subsection}{\numberline {2.1}Định nghĩa Persona}{4}{subsection.2.1}%
+\contentsline {subsection}{\numberline {2.2}Luồng hội thoại}{5}{subsection.2.2}%
+\contentsline {subsubsection}{\numberline {2.2.1}Kịch bản 1: Tương tác với CHRO (Beatrice)}{5}{subsubsection.2.2.1}%
+\contentsline {subsubsection}{\numberline {2.2.2}Kịch bản 2: Tương tác với Regional Manager (Carlo)}{5}{subsubsection.2.2.2}%
+\contentsline {subsection}{\numberline {2.3}Quản lý Trạng thái và Cảm xúc}{6}{subsection.2.3}%
+\contentsline {section}{\numberline {3}System Architecture}{7}{section.3}%
+\contentsline {subsection}{\numberline {3.1}Sơ đồ Kiến trúc Mức cao}{7}{subsection.3.1}%
+\contentsline {subsection}{\numberline {3.2}Cấu trúc Thư mục Dự án}{7}{subsection.3.2}%
+\contentsline {subsection}{\numberline {3.3}Tool Use}{8}{subsection.3.3}%
+\contentsline {subsection}{\numberline {3.4}API Design}{8}{subsection.3.4}%
+\contentsline {subsection}{\numberline {3.5}Cân bằng giữa Độ trễ và Chất lượng}{8}{subsection.3.5}%
+\contentsline {section}{\numberline {4}Supervisor Agent}{10}{section.4}%
+\contentsline {subsection}{\numberline {4.1}Cơ chế phát hiện bế tắc}{10}{subsection.4.1}%
+\contentsline {subsection}{\numberline {4.2}Hint Injection}{10}{subsection.4.2}%
+\contentsline {subsection}{\numberline {4.3}Theo dõi Tiến độ}{10}{subsection.4.3}%
+\contentsline {section}{\numberline {5}Safety \& Edge Cases}{12}{section.5}%
+\contentsline {subsection}{\numberline {5.1}Thiết kế Multi-Layer Safety}{12}{subsection.5.1}%
+\contentsline {subsection}{\numberline {5.2}Cơ chế Redirect}{12}{subsection.5.2}%
+\contentsline {section}{\numberline {6}Prototype \& Demo Results}{13}{section.6}%
+\contentsline {subsection}{\numberline {6.1}CLI Demo}{13}{subsection.6.1}%
+\contentsline {subsection}{\numberline {6.2}Kết quả Unit Tests}{13}{subsection.6.2}%
+\contentsline {subsection}{\numberline {6.3}Hướng dẫn Triển khai Ngắn gọn}{14}{subsection.6.3}%
+\contentsline {section}{\numberline {7}Khả năng Mở rộng}{15}{section.7}%
+\contentsline {section}{\numberline {8}FAQs}{15}{section.8}%
+\contentsline {section}{\numberline {9}Bức tranh Cạnh tranh}{15}{section.9}%
+\contentsline {section}{\numberline {10}Kết luận}{16}{section.10}%

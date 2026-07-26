@@ -1,0 +1,29 @@
+{
+    "module_1": {
+        "name": "Frame the leadership problem & define 'Group DNA'",
+        "milestones": [
+            "problem_statement",
+            "ceo_interview",
+            "chro_interview",
+            "competency_draft"
+        ]
+    },
+    "module_2": {
+        "name": "Design the 360° + coaching program",
+        "milestones": [
+            "instrument_blueprint",
+            "rater_journey",
+            "coaching_program",
+            "vendor_plan"
+        ]
+    },
+    "module_3": {
+        "name": "Cascade & measure adoption",
+        "milestones": [
+            "regional_mgr_interview",
+            "rollout_plan",
+            "change_risks",
+            "measurement_plan"
+        ]
+    }
+}

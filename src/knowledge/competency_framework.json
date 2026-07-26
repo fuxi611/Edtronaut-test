@@ -1,0 +1,22 @@
+{
+    "framework_name": "Gucci Group Leadership Competency Framework",
+    "pillars": [
+        {
+            "name": "Vision",
+            "description": "Thấu hiểu định hướng chiến lược và hình dung tương lai của thương hiệu."
+        },
+        {
+            "name": "Entrepreneurship",
+            "description": "Khuyến khích đổi mới, chấp nhận rủi ro có tính toán và hành động như người làm chủ."
+        },
+        {
+            "name": "Passion",
+            "description": "Truyền cảm hứng, thể hiện sự đam mê mãnh liệt với sản phẩm và thương hiệu."
+        },
+        {
+            "name": "Trust",
+            "description": "Xây dựng môi trường minh bạch, trao quyền và tôn trọng sự khác biệt."
+        }
+    ],
+    "levels": ["Thực thi (Execution)", "Quản lý (Management)", "Lãnh đạo Chiến lược (Strategic Leadership)"]
+}
